@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Blogging Platform</title>
+<link rel="stylesheet" href="Task5.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1><i class="fas fa-blog"></i> Blogging Platform</h1>
+    <p>Create • Publish • Share</p>
+</header>
+
+<div class="container">
+
+    <div class="blog-form">
+        <h2>Create Blog</h2>
+
+        <input type="text" id="title" placeholder="Enter Blog Title">
+
+        <textarea id="content"
+        placeholder="Write your blog here..."></textarea>
+
+        <p id="counter">0 Characters</p>
+
+        <button onclick="saveBlog()">
+            <i class="fas fa-paper-plane"></i> Publish Blog
+        </button>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="search"
+        placeholder="Search Blogs..."
+        onkeyup="searchBlogs()">
+    </div>
+
+    <div id="blogs"></div>
+
+</div>
+
+<script src="Task5.js"></script>
+</body>
+</html>
